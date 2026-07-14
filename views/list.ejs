@@ -1,0 +1,39 @@
+<%- include('header'); -%>
+
+    <div class="box" id="heading">
+        <h1> <%= listTitle %> </h1>
+        <h2 style="color: #fff;">Adicionar Tarefa</h2>
+    </div>
+
+    <div class="box">
+        <% for(let i = 0; i < newListItems.length; i++){ %>
+            <div class="item">
+                <input type="checkbox">
+                <p> <%= newListItems[i] %> </p>
+                <form class="delete-form" action="/delete" method="post">
+                    <input type="hidden" name="index" value= "<%= i %>">
+                    <button class="delete" type="submit">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                </form>
+                <form class="edit-form" action="/edit" method="post">
+                    <input type="hidden" name="editIndex" value= "<%= i %>">
+                    <button class="edit" type="submit">
+                        <i class="fa-solid fa-pen"></i>
+                    </button>
+                </form>
+            </div>
+        <%}%>
+
+
+        <form class="add-form" action="/" method="post" > 
+            <input type="text" name="newItem" autocomplete="off">
+            <button class="add" type="submit" name="list" value= "<%= listTitle %>">
+                <i class="fa-solid fa-check"></i>
+            </button>
+        </form>
+    </div>
+
+<%- include('footer'); -%>
+
+

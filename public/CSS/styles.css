@@ -1,0 +1,144 @@
+html {
+  background-color: #E4E9FD;
+  background-image: -webkit-linear-gradient(65deg, #eb1010 50%, #49484f 50%);
+  min-height: 1000px;
+  font-family: 'helvetica neue';
+}
+
+h1 {
+  color: #fff;
+  padding: 10px;
+}
+
+.box {
+  max-width: 400px;
+  margin: 50px auto;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 5px 5px 15px -5px rgba(0, 0, 0, 0.3);
+}
+
+#heading {
+  background-color: #eb1010;
+  text-align: center;
+}
+
+.item {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #F1F1F1;
+}
+
+.item:last-child {
+  border-bottom: 0;
+}
+
+input:checked+p {
+  text-decoration: line-through;
+  text-decoration-color: #eb1010;
+}
+
+input[type="checkbox"] {
+  margin: 20px;
+}
+
+p {
+  margin: 0;
+  padding: 20px;
+  font-size: 20px;
+  font-weight: 200;
+  color: black;
+}
+.add-form {
+  text-align: center;
+  margin-left: 20px;
+}
+
+.delete-form{
+margin-left: auto;
+margin-right: 15px;
+display: flex;
+align-items: center;
+}
+
+.add {
+background: none;
+border: none;
+font-size: 22px;
+cursor: pointer;
+padding: 8px;
+transition: transform 0.2s ease;
+}
+
+.delete {
+background: none;
+border: none;
+color: #e74c3c;
+font-size: 18px;
+cursor: pointer;
+padding: 0;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: transform 0.2s ease;
+}
+
+.add {
+color: #2446f4;
+}
+
+.delete:hover{
+color: #c0392b;
+transform: scale(1.15);
+}
+
+.add:hover {
+  transform: scale(1.15);
+}
+
+.edit {
+    background: none;
+    border: none;
+    color: #f39c12;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 8px;
+    transition: transform 0.2s ease;
+}
+
+.edit:hover {
+    color: #d68910;
+    transform: scale(1.15);
+}
+
+.edit-form {
+    display: flex;
+    align-items: center;
+}
+
+input[type="text"] {
+  text-align: center;
+  height: 60px;
+  top: 10px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  font-weight: 200;
+  width: 313px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  box-shadow: inset 0 -3px 0 0 #A683E3;
+}
+
+::placeholder {
+  color: grey;
+  opacity: 1;
+}
+
+footer {
+  color: #fff;
+  text-align: center;
+}
